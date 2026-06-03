@@ -6,6 +6,8 @@ Designed to give an LLM a quick semantic overview of a project using ~1/20th the
 
 ## Usage
 
+### Python API
+
 ```python
 from word_freq import WordFreq
 
@@ -18,6 +20,16 @@ for r in results:
     print(f'Codebase: {r["codebase"]}')
     print()
 ```
+
+### TUI
+
+Run the interactive terminal UI:
+
+```bash
+python tui.py
+```
+
+It prompts for the target directory and top-N count, prints results to the terminal, and automatically exports a markdown file to `logs/codebase-words-<timestamp>.md`.
 
 ### Output
 
@@ -51,6 +63,7 @@ Each entry shows:
 | `word_freq.py` | Python implementation |
 | `word_freq.ts` | TypeScript implementation |
 | `word_freq.json` | Tool metadata and config |
+| `tui.py` | Interactive terminal UI with markdown export |
 
 ## License
 
