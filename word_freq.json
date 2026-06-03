@@ -1,0 +1,27 @@
+{
+  "tool_name": "word_freq",
+  "version": "1.1.0",
+  "description": "Scans a codebase and returns the most frequently occurring words with their counts and the file containing the most occurrences.",
+  "config": {
+    "scan_depth": "recursive",
+    "binary_filter": true,
+    "case_insensitive": true,
+    "word_pattern": "[a-zA-Z_]\\w+"
+  },
+  "output_schema": {
+    "type": "array",
+    "items": {
+      "word": "string",
+      "codebase": "number",
+      "script": "string"
+    }
+  },
+  "output_formats": {
+    "python": {
+      "class_name": "WordFreq"
+    },
+    "javascript": {
+      "class_name": "WordFreq"
+    }
+  }
+}
